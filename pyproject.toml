@@ -1,0 +1,25 @@
+[project]
+name = "hall-bookings"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pyarrow",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.setuptools]
+packages = ["hall_bookings"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+exclude = [".venv"]
+
+[project.scripts]
+hall-bookings = "hall_bookings.hall_bookings:main"

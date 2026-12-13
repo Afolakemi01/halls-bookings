@@ -1,0 +1,355 @@
+{
+  "export_date": "2026-12-11",
+  "period": {
+    "start": "2026-11-01",
+    "end": "2026-11-30"
+  },
+  "bookings": [
+    {
+      "booking_id": "B1001",
+      "hall_id": "H01",
+      "status": "confirmed",
+      "attendees": 45,
+      "slot": {
+        "date": "2026-11-02",
+        "hours": "3"
+      },
+      "hirer": {
+        "name": "Ashton Knit Club",
+        "email": "knit@example.org"
+      }
+    },
+    {
+      "booking_id": "B1002",
+      "hall_id": "H02",
+      "status": "confirmed",
+      "attendees": 20,
+      "slot": {
+        "date": "2026-11-03",
+        "hours": "2"
+      },
+      "hirer": {
+        "name": "Droylsden Chess Group",
+        "email": "chess@example.org"
+      }
+    },
+    {
+      "booking_id": "B1003",
+      "hall_id": "H03",
+      "status": "confirmed",
+      "attendees": 110,
+      "slot": {
+        "date": "2026-11-05",
+        "hours": "4.5"
+      },
+      "hirer": {
+        "name": "Hyde Brass Band",
+        "email": "brass@example.org"
+      }
+    },
+    {
+      "booking_id": "B1004",
+      "hall_id": "H01",
+      "status": "confirmed",
+      "attendees": 60,
+      "slot": {
+        "date": "2026-11-07",
+        "hours": "2.5"
+      },
+      "hirer": {
+        "name": "Tameside Book Swap",
+        "email": "books@example.org"
+      }
+    },
+    {
+      "booking_id": "B1005",
+      "hall_id": "H04",
+      "status": "confirmed",
+      "attendees": 26,
+      "slot": {
+        "date": "2026-11-08",
+        "hours": "1.5"
+      },
+      "hirer": {
+        "name": "1st Stalybridge Cubs",
+        "email": "cubs@example.org"
+      }
+    },
+    {
+      "booking_id": "B1006",
+      "hall_id": "H06",
+      "status": "confirmed",
+      "attendees": 15,
+      "slot": {
+        "date": "2026-11-09",
+        "hours": "2"
+      },
+      "hirer": {
+        "name": "Denton Yoga",
+        "email": "yoga@example.org"
+      }
+    },
+    {
+      "booking_id": "B1007",
+      "hall_id": "H02",
+      "status": "cancelled",
+      "attendees": 18,
+      "slot": {
+        "date": "2026-11-10",
+        "hours": "3"
+      },
+      "hirer": {
+        "name": "Droylsden Chess Group",
+        "email": "chess@example.org"
+      }
+    },
+    {
+      "booking_id": "B1002",
+      "hall_id": "H02",
+      "status": "confirmed",
+      "attendees": 22,
+      "slot": {
+        "date": "2026-11-11",
+        "hours": "2"
+      },
+      "hirer": {
+        "name": "Audenshaw Choir",
+        "email": "choir@example.org"
+      }
+    },
+    {
+      "booking_id": "B1008",
+      "hall_id": "H03",
+      "status": "confirmed",
+      "attendees": 70,
+      "slot": {
+        "date": "2026-10-31",
+        "hours": "3"
+      },
+      "hirer": {
+        "name": "Hyde Halloween Party",
+        "email": "party@example.org"
+      }
+    },
+    {
+      "booking_id": "B1009",
+      "hall_id": "H01",
+      "status": "confirmed",
+      "attendees": 30,
+      "slot": {
+        "date": "2026-11-31",
+        "hours": "2"
+      },
+      "hirer": {
+        "name": "Ashton Knit Club",
+        "email": "knit@example.org"
+      }
+    },
+    {
+      "booking_id": "B1010",
+      "hall_id": "H04",
+      "status": "confirmed",
+      "attendees": 10,
+      "slot": {
+        "date": "2026-11-12",
+        "hours": "0"
+      },
+      "hirer": {
+        "name": "Scout Leaders Meeting",
+        "email": "leaders@example.org"
+      }
+    },
+    {
+      "booking_id": "B1011",
+      "hall_id": "H02",
+      "status": "confirmed",
+      "attendees": 12,
+      "slot": {
+        "date": "2026-11-13",
+        "hours": "two"
+      },
+      "hirer": {
+        "name": "Droylsden Craft Circle",
+        "email": "craft@example.org"
+      }
+    },
+    {
+      "booking_id": "B1012",
+      "hall_id": "H03",
+      "status": " Confirmed ",
+      "attendees": 95,
+      "slot": {
+        "date": "2026-11-14",
+        "hours": "6"
+      },
+      "hirer": {
+        "name": "Hyde Wedding Reception",
+        "email": "wedding@example.org"
+      }
+    },
+    {
+      "booking_id": "B1013",
+      "hall_id": "H01",
+      "status": "confirmed",
+      "attendees": 25,
+      "hirer": {
+        "name": "Ashton Seniors Lunch",
+        "email": "lunch@example.org"
+      }
+    },
+    {
+      "booking_id": "B1014",
+      "hall_id": null,
+      "status": "confirmed",
+      "attendees": 20,
+      "slot": {
+        "date": "2026-11-16",
+        "hours": "2"
+      },
+      "hirer": {
+        "name": "Mossley Walkers",
+        "email": "walkers@example.org"
+      }
+    },
+    {
+      "booking_id": "",
+      "hall_id": "H02",
+      "status": "confirmed",
+      "attendees": 8,
+      "slot": {
+        "date": "2026-11-17",
+        "hours": "1"
+      },
+      "hirer": {
+        "name": "Unknown",
+        "email": "none@example.org"
+      }
+    },
+    {
+      "booking_id": "B1016",
+      "hall_id": "H04",
+      "status": "confirmed",
+      "attendees": 20,
+      "slot": {
+        "date": "2026-11-30",
+        "hours": "12"
+      },
+      "hirer": {
+        "name": "Stalybridge Gaming Marathon",
+        "email": "gaming@example.org"
+      }
+    },
+    {
+      "booking_id": "B1017",
+      "hall_id": "H03",
+      "status": "confirmed",
+      "attendees": 100,
+      "slot": {
+        "date": "2026-12-01",
+        "hours": "4"
+      },
+      "hirer": {
+        "name": "Hyde Christmas Fair",
+        "email": "fair@example.org"
+      }
+    },
+    {
+      "booking_id": "B1018",
+      "hall_id": "H02",
+      "status": "confirmed",
+      "attendees": "lots",
+      "slot": {
+        "date": "2026-11-18",
+        "hours": "1.5"
+      },
+      "hirer": {
+        "name": "Droylsden Toddler Group",
+        "email": "toddlers@example.org"
+      }
+    },
+    {
+      "booking_id": "B1019",
+      "hall_id": "H01",
+      "status": "pending",
+      "attendees": 30,
+      "slot": {
+        "date": "2026-11-20",
+        "hours": "2"
+      },
+      "hirer": {
+        "name": "Ashton Film Night",
+        "email": "film@example.org"
+      }
+    },
+    {
+      "booking_id": "B1020",
+      "hall_id": "H02",
+      "status": "confirmed",
+      "attendees": 0,
+      "slot": {
+        "date": "2026-11-21",
+        "hours": "2.5"
+      },
+      "hirer": {
+        "name": "Droylsden Craft Circle",
+        "email": "craft@example.org"
+      }
+    },
+    {
+      "booking_id": "B1021",
+      "hall_id": "H04",
+      "status": "cancelled",
+      "attendees": 12,
+      "slot": {
+        "date": "2026-11-22",
+        "hours": "2"
+      },
+      "hirer": {
+        "name": "1st Stalybridge Cubs",
+        "email": "cubs@example.org"
+      }
+    },
+    {
+      "booking_id": "B1022",
+      "hall_id": "H03",
+      "status": "confirmed",
+      "attendees": 80,
+      "slot": {
+        "date": "2026-11-25",
+        "hours": "3.5"
+      },
+      "hirer": {
+        "name": "Hyde Brass Band",
+        "email": "brass@example.org"
+      }
+    },
+    {
+      "booking_id": "B1023",
+      "hall_id": "H02",
+      "status": "confirmed",
+      "attendees": 25,
+      "slot": {
+        "date": "2026-11-26",
+        "hours": "12.5"
+      },
+      "hirer": {
+        "name": "Droylsden Gaming Night",
+        "email": "gaming2@example.org"
+      }
+    },
+    {
+      "booking_id": "B1024",
+      "hall_id": "H01",
+      "status": "confirmed",
+      "attendees": 52,
+      "slot": {
+        "date": "2026-11-28",
+        "hours": "4"
+      },
+      "hirer": {
+        "name": "Tameside Book Swap",
+        "email": "books@example.org"
+      }
+    }
+  ]
+}
